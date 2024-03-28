@@ -2,8 +2,7 @@
 
 # By: Noah Lane
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of this lab was to serve as an introduction to coding in python and to learn how to set up and navigate a notebook on Anaconda Cloud.  The lab then provided a tutorial 
 # Test Procedures
 1. Download the Lab 1 binder and data files from the HEC-Spring-2024UK page
 2. Complete the tutorial
