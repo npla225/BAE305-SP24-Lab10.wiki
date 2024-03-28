@@ -16,6 +16,6 @@ def reversed_str(input_str):
     return reversed_str
 print(reversed_str('hannah'))
 ``` 
-# Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+
 # Conclusion
+This lab served as an introduction to the python coding language and syntax on the anaconda cloud platform. The platform also provides helpful tools such as an ai assistant that can provide usefull functions and portions of code that can aid in the creation of your program.
